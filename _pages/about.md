@@ -4,7 +4,7 @@ title: about
 permalink: /
 subtitle: >
   <span class="org">MIT</span> Computer Science and Engineering &middot;
-  YC Founder (S26) &middot;
+  YC Founder (P25) &middot;
   ML Researcher
 
 profile:
@@ -33,8 +33,8 @@ timeline:
   title: timeline
 ---
 
-I’m currently cofounder/CTO of <span class="org">Palette (YC S26)</span>, building the next generation of AI native media and creative agentic workflows. I’m also a part-time student at <span class="org">Stanford</span> MSCS with an AI specialization.
+I’m Co-Founder and CTO of <span class="org">Photonium (YC P25)</span>, building the next generation of design for optics and semiconductors with multimodal generative models. I’m currently on leave as a part time MSCS student at <span class="org">Stanford</span>, where I specialized in AI. Previously, I was Co-Founder and CTO of <span class="org">Palette (YC S26)</span>, a venture-backed seed stage company building the next generation of multimodal intelligence.
 
-In the past, I have worked on spatial intelligence at <span class="org">NYU CILVR Lab</span>, game theory LLM research at <span class="org">MIT LIDS</span>, engineering chatbot improvement loops at <span class="org">Amazon</span>, analyzing mvASD through biological signals at <span class="org">MIT Media Lab</span>, computer vision for biodiversity at <span class="org">CSAIL</span>, and bioinformatics research at <span class="org">ASTAR</span>. I graduated with a bachelor’s degree in CS from <span class="org">MIT</span>.
+In my past life, I’ve worked on embodied intelligence at <span class="org">NYU CILVR Lab</span>, game theory LLM research at <span class="org">MIT LIDS</span>, ML engineering for feedback loops at <span class="org">Amazon</span>, analyzing mvASD through biological signals at <span class="org">MIT Media Lab</span>, computer vision for biodiversity at <span class="org">CSAIL</span>, and bioinformatics ML research at <span class="org">A*STAR</span>. I graduated with a bachelor’s degree in CS and engineering from <span class="org">MIT</span>, with HKN honors, Chinese minor, Gordon Engineering Leadership certificate, and Fung Scholars award.
 
-My life outside of work is mainly filled with discovering new cafes/restaurants, dance, photography, volleyball, running, swimming, and painting.
+My life outside of work is mainly filled with discovering new cafes/restaurants, dance, photography, art, volleyball, running, swimming.

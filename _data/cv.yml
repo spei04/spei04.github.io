@@ -1,13 +1,14 @@
 cv:
   name: Serena Pei
-  label: MIT CS · YC Founder (S26) · ML Researcher
+  label: MIT CS · YC Founder (P25) · ML Researcher
   email: serenapei123@gmail.com
   location: San Francisco, CA
   image: ""
   summary: >
     I work at the intersection of rigorous machine learning research and high-stakes system engineering.
-    I studied computer science and engineering at MIT and am a founder in the Y Combinator S26 batch, where I focus on
-    translating deep technical ideas into real world systems.
+    I studied computer science and engineering at MIT and am the Co-Founder and CTO of Photonium (YC P25),
+    building the next generation of design for optics and semiconductors with multimodal generative models.
+    I previously co-founded Palette (YC S26), a venture-backed seed-stage company building multimodal intelligence.
 
     My research spans CSAIL, the Media Lab, and LIDS, focusing on distribution shifts in computer
     vision, human computer interaction, multimodal data analysis, and multiagent strategy with LLMs.
@@ -36,7 +37,7 @@ cv:
         start_date: 2026
         end_date: present
         highlights:
-          - "Part-time, beginning September 2026"
+          - "Part-time, beginning September 2026; currently on leave"
 
       - institution: Massachusetts Institute of Technology
         location: Cambridge, MA
@@ -59,11 +60,18 @@ cv:
         end_date: 2026-05
 
     Experience:
+      - company: "Photonium (Y Combinator P25)"
+        position: Co-Founder, CTO
+        location: San Francisco, CA
+        start_date: 2026
+        end_date: present
+        summary: Building the next generation of design tools for optics and semiconductors with multimodal generative models.
+
       - company: "Palette ($500K pre-seed funding led by Y Combinator S26)"
-        position: Founder, CTO
+        position: Co-Founder, CTO
         location: San Francisco, CA
         start_date: 2026-02
-        end_date: present
+        end_date: 2026
 
       - company: MIT Laboratory for Information & Decision Systems (LIDS)
         position: Researcher
